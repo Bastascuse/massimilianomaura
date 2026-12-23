@@ -39,6 +39,8 @@ header a.logo small{display:block;font-size:9px;letter-spacing:.2em;opacity:.7}
 .card ul{margin:0 0 18px;padding:0;list-style:none;font-size:15px}
 .card li{padding-left:26px;position:relative;margin:6px 0}
 .card li:before{content:"✓";position:absolute;left:0;font-weight:700;background:var(--yellow);width:18px;height:18px;border-radius:50%;font-size:11px;display:flex;align-items:center;justify-content:center;top:3px}
+.card .cover{float:right;width:118px;margin:-58px -8px 10px 14px;border-radius:6px;box-shadow:0 16px 34px rgba(0,0,0,.45);transform:rotate(4deg)}
+.card ul{clear:none}
 .small{font-size:12.5px;color:#777;margin-top:12px}
 section{padding:72px 0}
 h2.t{font-family:"Playfair Display",Georgia,serif;font-size:clamp(32px,4.4vw,48px);line-height:1.1;margin:0 0 14px;text-align:center;font-weight:600}
@@ -53,7 +55,8 @@ h2.t{font-family:"Playfair Display",Georgia,serif;font-size:clamp(32px,4.4vw,48p
 .ses h3{font-size:17px;line-height:1.3;margin:0}
 .ses.first{background:var(--yellow)}
 .steps{max-width:760px;margin:30px auto 0}
-.step{padding:22px 0;border-bottom:1px solid #e3e3dc}
+.step{padding:16px 0;border-bottom:1px solid #e3e3dc}
+.step h3{margin:0 !important}
 .step h3{font-family:"Playfair Display",Georgia,serif;font-size:24px;margin:0 0 6px}
 .step p{margin:0;color:#333}
 .soft{background:var(--soft)}
@@ -69,7 +72,7 @@ footer{background:#000;color:#aaa;font-size:14px;padding:34px 0;text-align:cente
 footer a{color:#ddd}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
-@media (max-width:900px){.hero .wrap,.intro,.bio{grid-template-columns:1fr}.cal{grid-template-columns:1fr 1fr}.bio img{max-width:240px;margin:0 auto}.hero .bg{opacity:.35}}
+@media (max-width:900px){.card .cover{width:96px;margin-top:-40px}.hero .wrap,.intro,.bio{grid-template-columns:1fr}.cal{grid-template-columns:1fr 1fr}.bio img{max-width:240px;margin:0 auto}.hero .bg{opacity:.35}}
 </style>
 </head>
 <body>
@@ -84,6 +87,7 @@ footer a{color:#ddd}
       <p class="sub">Il workbook gratuito per chiudere il 2026 con un bilancio onesto e progettare il 2027 con intenzione. Più 4 sessioni live su Zoom per compilarlo insieme a me.</p>
     </div>
     <div class="card" id="iscriviti">
+      <img class="cover" src="reset-copertina.jpg" alt="Copertina del workbook Basta Scuse RE-SET 2027">
       <h2>Ricevi il tuo RE-SET 2027 gratis</h2>
       <p>Lascia nome, email e cellulare: ti mando subito il workbook da stampare e il link per le sessioni live.</p>
       <ul>
@@ -129,12 +133,15 @@ footer a{color:#ddd}
 <section>
   <div class="wrap">
     <h2 class="t">Cosa trovi dentro</h2>
-    <p class="lead">Un percorso in due tempi: prima guardi il 2026 com'è stato davvero, poi progetti il 2027.</p>
-    <div class="steps">
-      <div class="step"><h3>Il bilancio del 2026</h3><p>Ripercorri l'anno mese per mese, con il rullino delle foto e l'agenda in mano. Senza giudicarti: stai solo risvegliando la memoria.</p></div>
-      <div class="step"><h3>Il sabotatore del tuo 2026</h3><p>Quale delle 9 voci ti ha frenato di più? E quanto ti sono costate le tue scuse, in soldi, salute, relazioni e opportunità?</p></div>
-      <div class="step"><h3>Le 7 domande</h3><p>I momenti migliori, i più difficili, cosa hai imparato su di te. Poi le tue 3 intenzioni e cosa smetterai, continuerai e inizierai a fare nel 2027.</p></div>
-      <div class="step"><h3>Il tuo risultato 2027 e il patto con te stesso</h3><p>Una cosa sola, misurabile, con il primo passo in calendario entro il 31 gennaio 2027. E un patto firmato da tenere dove lo vedi ogni giorno.</p></div>
+        <div class="steps">
+      <div class="step"><h3>Il bilancio del tuo 2026</h3></div>
+      <div class="step"><h3>Il sabotatore del tuo 2026</h3></div>
+      <div class="step"><h3>Cos'hai rimandato? Il prezzo delle tue scuse</h3></div>
+      <div class="step"><h3>Le 7 domande</h3></div>
+      <div class="step"><h3>Le tue 3 intenzioni per il 2027</h3></div>
+      <div class="step"><h3>Cosa smetti, continui e inizi a fare nel 2027</h3></div>
+      <div class="step"><h3>Il tuo risultato 2027</h3></div>
+      <div class="step"><h3>Il patto con te stesso</h3></div>
     </div>
   </div>
 </section>
