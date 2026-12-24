@@ -87,6 +87,9 @@ footer a{color:#ddd}
 .kartra_optin_container9a96876e2f8f3dc4f3cf45f02c61c0c1 .kartra-optin-checkbox small{width:20px!important;height:20px!important;min-width:20px!important;border:2px solid #111!important;border-radius:5px!important;background:#fff!important;opacity:1!important;visibility:visible!important}
 .kartra_optin_container9a96876e2f8f3dc4f3cf45f02c61c0c1 .kartra-optin-checkbox small.bs-on{background:#FFE24A!important}
 .kartra_optin_container9a96876e2f8f3dc4f3cf45f02c61c0c1 .js_gdpr_label_communications,.kartra_optin_container9a96876e2f8f3dc4f3cf45f02c61c0c1 .js_gdpr_label_terms{font-size:14px!important;color:#111!important}
+.note-form{background:#FFF8D6;border-left:4px solid var(--yellow);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:13.5px;line-height:1.5;color:#222}
+.note-form p{margin:0}
+.note-form p+p{margin-top:8px}
 @media (max-width:900px){.hero-video{max-width:none}.hero .card{margin-top:0}.card .cover{width:96px;margin-top:-40px}.hero .wrap,.intro,.bio{grid-template-columns:1fr}.cal{grid-template-columns:1fr 1fr}.bio img{max-width:240px;margin:0 auto}.hero .bg{opacity:.35}}
 </style>
 </head>
@@ -118,6 +121,10 @@ footer a{color:#ddd}
       /* spunte GDPR ben visibili, anche su iPhone */
       (function(){var n=0,t=setInterval(function(){n++;var c=document.querySelector('.kartra_optin_container9a96876e2f8f3dc4f3cf45f02c61c0c1');var boxes=c?c.querySelectorAll('input[type=checkbox]'):[];if(boxes.length){[].forEach.call(boxes,function(cb){if(cb.dataset.bs)return;cb.dataset.bs=1;var sm=cb.parentNode.querySelector('small');function upd(){if(!sm)return;if(cb.checked){sm.classList.add('bs-on');sm.innerHTML='<span style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font:800 14px/1 sans-serif;color:#111">&#10003;</span>'}else{sm.classList.remove('bs-on');sm.innerHTML=''}}cb.addEventListener("change",upd);upd()});clearInterval(t)}if(n>80)clearInterval(t)},250)})();
       </script>
+      <div class="note-form">
+        <p><b>📱 Scrivi il tuo numero di cellulare corretto:</b> ti serve per ricevere i link delle sessioni Zoom gratuite.</p>
+        <p><b>✉️ Non ti arriva l'email?</b> Controlla nello spam o in «Promozioni» e sposta il messaggio nella posta principale, così non perdi i prossimi.</p>
+      </div>
       <p class="small">Niente spam: puoi cancellarti con un clic quando vuoi. <a href="https://strategieefficaci.com/privacy-policy">Privacy policy</a>.</p>
     </div>
   </div>
